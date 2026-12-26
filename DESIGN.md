@@ -231,7 +231,7 @@ Komponen didesain padat, langsung terbaca, dan responsif terhadap sentuhan maupu
 - **Style, typography, default/hover/active states, mobile treatment:** Di desktop (`>= 1024px`), menu vertikal di dalam kartu putih lengket dengan item radius `12px`, teks `12px`, ikon tetap lebar `16px`; state default berwarna `#475569` dengan hover latar `#f1f5f9`, sedangkan state aktif memakai latar penuh `#2563eb` dan teks putih. Di mobile (`< 1024px`), beralih ke bilah kaca melayang di bawah (`rgba(255,255,255,0.96)` + `backdrop-filter: blur(12px)`) berisi 4 tab utama plus tombol `More` yang membuka grid menu 2 kolom.
 
 ### Signature Components
-- **Bilah Aksi Batch Melayang (`#batch-summary-bar`):** Bilah melayang gelap/kontras di bagian bawah layar ketika item dipilih untuk aksi massal; masuk dan keluar dengan animasi fade+slide (`tabFadeIn`/`tabFadeOut` saat `prefers-reduced-motion: reduce`), dan otomatis melebar penuh di layar `< 640px`.
+- **Bilah Aksi Batch Melayang (`#batch-summary-bar`):** Bilah melayang gelap/kontras di bagian bawah layar ketika item dipilih untuk aksi massal; otomatis melebar penuh di layar `< 640px`.
 - **Toast Notifikasi (`#toast-container`):** Umpan balik mengambang di pojok kanan bawah berlatar gelap semantik (`bg-emerald-900` untuk sukses, `bg-rose-900` untuk galat), radius `16px`, tampil `2.5 detik` dengan transisi opacity/posisi.
 - **Kartu Verifikasi QR Publik (`#qr-verification-view`) & Area Cetak (`#print-area`):** Konteks khusus yang diisolasi oleh kelas `body.qr-verification` dan `@media print` sehingga dokumen publik maupun cetak surat resmi tampil bersih sesuai peruntukannya.
 
@@ -246,4 +246,4 @@ Komponen didesain padat, langsung terbaca, dan responsif terhadap sentuhan maupu
 ### Don't:
 - **Don't** campurkan tema Teal Verifikasi QR (`#075e54`–`#15947f`) atau gaya cetak polos ke dalam tab operasional utama aplikasi.
 - **Don't** gunakan bayangan berat (`shadow-xl`/`shadow-2xl`) pada kartu statis di halaman; simpan hanya untuk modal, toast, popover, dan bilah aksi melayang.
-- **Don't** hilangkan umpan balik perubahan state atau ubah animasi `tabFadeIn`/`tabFadeOut` tanpa menjaga event transisi komponen melayang saat `prefers-reduced-motion: reduce`.
+- **Don't** hilangkan umpan balik perubahan state atau terapkan animasi modal `.modal-overlay` pada elemen non-modal; pertahankan transisi non-spasial singkat saat `prefers-reduced-motion: reduce`.

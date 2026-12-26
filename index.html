@@ -95,10 +95,10 @@
         }
         .nav-btn:focus-visible { outline-offset: 3px; }
         /* Animasi modal: overlay memudar, panel muncul lembut dari bawah */
-        .fixed.inset-0:not(.hidden) {
+        .modal-overlay:not(.hidden) {
             animation: modalOverlayIn 180ms ease-out both;
         }
-        .fixed.inset-0:not(.hidden) > div {
+        .modal-overlay:not(.hidden) > div {
             animation: modalPanelIn 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
         }
         @keyframes modalOverlayIn {
@@ -109,12 +109,12 @@
             from { opacity: 0; transform: translateY(10px) scale(0.985); }
             to { opacity: 1; transform: translateY(0) scale(1); }
         }
-        .fixed.inset-0.modal-closing {
+        .modal-overlay.modal-closing {
             display: flex !important;
             animation: modalOverlayOut 160ms ease-in both;
             pointer-events: none;
         }
-        .fixed.inset-0.modal-closing > div {
+        .modal-overlay.modal-closing > div {
             animation: modalPanelOut 140ms ease-in both;
         }
         @keyframes modalOverlayOut {
@@ -124,12 +124,6 @@
         @keyframes modalPanelOut {
             from { opacity: 1; transform: translateY(0) scale(1); }
             to { opacity: 0; transform: translateY(8px) scale(0.985); }
-        }
-            from { opacity: 1; }
-            to { opacity: 0; }
-        }
-            from { opacity: 0; transform: translate(-50%, 18px) scale(0.96); }
-            to { opacity: 1; transform: translate(-50%, 0) scale(1); }
         }
         /* Responsif tabel dan modal pada layar kecil */
         .overflow-x-auto > table { width: 100%; }
@@ -163,8 +157,8 @@
             .overflow-x-auto > table { min-width: 0; table-layout: fixed; }
             .overflow-x-auto > table th,
             .overflow-x-auto > table td { overflow-wrap: anywhere; word-break: break-word; }
-            .fixed.inset-0:not(.hidden) { align-items: flex-end; padding: .75rem; }
-            .fixed.inset-0:not(.hidden) > div {
+            .modal-overlay:not(.hidden) { align-items: flex-end; padding: .75rem; }
+            .modal-overlay:not(.hidden) > div {
                 width: 100%;
                 max-width: none;
                 max-height: calc(100dvh - 1.5rem);
@@ -172,8 +166,8 @@
                 border-radius: 1.25rem;
                 padding: 1rem;
             }
-            .fixed.inset-0:not(.hidden) > div > .flex.justify-end,
-            .fixed.inset-0:not(.hidden) > div > div.flex.justify-end {
+            .modal-overlay:not(.hidden) > div > .flex.justify-end,
+            .modal-overlay:not(.hidden) > div > div.flex.justify-end {
                 flex-wrap: wrap;
             }
             #batch-summary-bar {
@@ -190,7 +184,7 @@
             #batch-summary-bar > .h-4 { display: none; }
             #batch-summary-bar > div:last-child { width: 100%; }
             #batch-summary-bar > div:last-child button { flex: 1 1 auto; }
-            .modal-closing { align-items: flex-end !important; }
+            .modal-overlay.modal-closing { align-items: flex-end !important; }
         }
         @media (prefers-reduced-motion: reduce) {
             /* Matikan animasi dekoratif berulang */
@@ -1477,7 +1471,7 @@
                 </div>
 
                 <!-- MODAL GENERATOR SURAT TAGIHAN -->
-                <div id="modalSuratTagihan" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs hidden">
+                <div id="modalSuratTagihan" class="modal-overlay fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs hidden">
                     <div class="bg-white rounded-2xl border border-slate-200 shadow-xl w-full max-w-2xl p-6 space-y-4 max-h-[90vh] overflow-y-auto">
                         <div class="flex justify-between items-center border-b border-slate-100 pb-3">
                             <h3 class="font-bold text-sm text-slate-900 flex items-center gap-2 text-blue-700"><i class="fa-solid fa-file-invoice"></i> Generator Surat Tagihan PBB</h3>
@@ -1495,7 +1489,7 @@
                 </div>
 
                 <!-- MODAL PREVIEW PESAN BATCH WA -->
-                <div id="modalBatchWa" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs hidden">
+                <div id="modalBatchWa" class="modal-overlay fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs hidden">
                     <div class="bg-white rounded-2xl border border-slate-200 shadow-xl w-full max-w-lg p-6 space-y-4">
                         <div class="flex justify-between items-center border-b border-slate-100 pb-3">
                             <h3 class="font-bold text-sm text-slate-900 flex items-center gap-2 text-emerald-700">
@@ -1528,7 +1522,7 @@
     </div>
 
     <!-- MODAL PILIHAN CETAK TUNGGAKAN -->
-    <div id="modalCetakTunggakan" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs hidden no-print">
+    <div id="modalCetakTunggakan" class="modal-overlay fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs hidden no-print">
         <div class="bg-white rounded-2xl border border-slate-200 shadow-xl w-full max-w-md p-6 space-y-4">
             <div class="flex justify-between items-center border-b border-slate-100 pb-3">
                 <h3 class="font-bold text-sm text-slate-900 flex items-center gap-2">
@@ -1585,7 +1579,7 @@
     </div>
 
     <!-- MODAL PILIHAN CETAK KETETAPAN PER KOLEKTOR -->
-    <div id="modalCetakKetetapanKolektor" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs hidden no-print">
+    <div id="modalCetakKetetapanKolektor" class="modal-overlay fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs hidden no-print">
         <div class="bg-white rounded-2xl border border-slate-200 shadow-xl w-full max-w-md p-6 space-y-4">
             <div class="flex justify-between items-center border-b border-slate-100 pb-3">
                 <h3 class="font-bold text-sm text-slate-900 flex items-center gap-2">
@@ -1616,7 +1610,7 @@
     </div>
 
     <!-- MODAL KONFIRMASI AKSI -->
-    <div id="modal-confirm-action" class="hidden fixed inset-0 z-[70] bg-slate-900/60 p-4 flex items-center justify-center backdrop-blur-sm">
+    <div id="modal-confirm-action" class="modal-overlay hidden fixed inset-0 z-[70] bg-slate-900/60 p-4 flex items-center justify-center backdrop-blur-sm">
         <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full p-6 space-y-4 border border-slate-200">
             <div class="flex items-center gap-3">
                 <div id="confirm-action-icon" class="w-11 h-11 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center text-lg" aria-hidden="true">
@@ -1637,7 +1631,7 @@
     </div>
 
     <!-- MODAL TAMBAH SUBJEK PAJAK -->
-    <div id="modal-add-wp" class="hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
+    <div id="modal-add-wp" class="modal-overlay hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
         <div class="bg-white rounded-2xl shadow-xl max-w-md mx-auto my-4 sm:mt-16 p-5 space-y-3">
             <h3 class="font-bold text-slate-800">Tambah Subjek Pajak Baru</h3>
             <input id="tambah-nama-wp-nama" class="w-full px-3 py-2 text-xs border border-slate-200 rounded-xl" placeholder="Nama Subjek Pajak">
@@ -1652,12 +1646,12 @@
     </div>
 
     <!-- MODAL MANAJEMEN SUBJEK PAJAK -->
-    <div id="modal-wp-detail" class="hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
+    <div id="modal-wp-detail" class="modal-overlay hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
         <div class="bg-white rounded-2xl shadow-xl max-w-4xl mx-auto mt-8 p-5">
             <div id="wp-detail-content"></div>
         </div>
     </div>
-    <div id="modal-edit-wp" class="hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
+    <div id="modal-edit-wp" class="modal-overlay hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
         <div class="bg-white rounded-2xl shadow-xl max-w-md mx-auto my-4 sm:mt-16 p-5 space-y-3">
             <h3 class="font-bold text-slate-800">Edit Subjek Pajak</h3>
             <input id="edit-wp-id" type="hidden">
@@ -1671,7 +1665,7 @@
             <div class="flex justify-end gap-2"><button type="button" onclick="tutupModalEditWp()" class="px-3 py-2 text-xs border rounded-xl">Batal</button><button type="button" onclick="simpanEditWp()" class="px-3 py-2 text-xs bg-blue-600 text-white rounded-xl">Simpan</button></div>
         </div>
     </div>
-    <div id="modal-edit-nop" class="hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
+    <div id="modal-edit-nop" class="modal-overlay hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
         <div class="bg-white rounded-2xl shadow-xl max-w-md mx-auto my-4 sm:mt-16 p-5 space-y-3">
             <h3 class="font-bold text-slate-800">Edit Wilayah & Kolektor NOP</h3>
             <p id="edit-nop-label" class="text-[11px] text-slate-500"></p>
@@ -1681,7 +1675,7 @@
             <div class="flex justify-end gap-2"><button type="button" onclick="tutupModalEditNop()" class="px-3 py-2 text-xs border rounded-xl">Batal</button><button type="button" onclick="simpanEditNop()" class="px-3 py-2 text-xs bg-blue-600 text-white rounded-xl">Simpan</button></div>
         </div>
     </div>
-    <div id="modal-tambah-nop" class="hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
+    <div id="modal-tambah-nop" class="modal-overlay hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
         <div class="bg-white rounded-2xl shadow-xl max-w-md mx-auto my-4 sm:mt-16 p-5 space-y-3">
             <h3 class="font-bold text-slate-800">Tambah NOP ke Subjek Pajak</h3>
             <input id="tambah-nop-wp-id" type="hidden">
@@ -1692,7 +1686,7 @@
     </div>
 
     <!-- MODAL NOP TANPA SUBJEK PAJAK -->
-    <div id="modal-nop-tanpa-wp" class="hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
+    <div id="modal-nop-tanpa-wp" class="modal-overlay hidden fixed inset-0 z-50 bg-slate-900/50 p-4 overflow-y-auto">
         <div class="bg-white rounded-2xl shadow-xl max-w-4xl mx-auto mt-8 p-5 space-y-4">
             <div class="flex justify-between items-center">
                 <div>
