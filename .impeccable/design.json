@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-04-17T00:00:00.000Z",
+  "title": "Design System: SIP-PBB Desa",
+  "extensions": {
+    "colorMeta": {
+      "civic-blue": {
+        "role": "primary",
+        "displayName": "Biru Layanan",
+        "canonical": "oklch(54.6% 0.215 262.9)",
+        "tonalRamp": [
+          "oklch(22% 0.11 262.9)",
+          "oklch(32% 0.15 262.9)",
+          "oklch(44% 0.19 262.9)",
+          "oklch(54.6% 0.215 262.9)",
+          "oklch(66% 0.18 262.9)",
+          "oklch(78% 0.12 262.9)",
+          "oklch(89% 0.06 262.9)",
+          "oklch(96% 0.02 262.9)"
+        ]
+      },
+      "civic-blue-deep": {
+        "role": "primary",
+        "displayName": "Biru Layanan Dalam",
+        "canonical": "oklch(48.8% 0.217 264.4)",
+        "tonalRamp": [
+          "oklch(20% 0.11 264.4)",
+          "oklch(30% 0.15 264.4)",
+          "oklch(40% 0.19 264.4)",
+          "oklch(48.8% 0.217 264.4)",
+          "oklch(62% 0.17 264.4)",
+          "oklch(74% 0.12 264.4)",
+          "oklch(87% 0.06 264.4)",
+          "oklch(95% 0.02 264.4)"
+        ]
+      },
+      "civic-blue-tint": {
+        "role": "primary",
+        "displayName": "Biru Layanan Halus",
+        "canonical": "oklch(96.8% 0.015 255)",
+        "tonalRamp": [
+          "oklch(24% 0.09 255)",
+          "oklch(35% 0.12 255)",
+          "oklch(47% 0.15 255)",
+          "oklch(59% 0.14 255)",
+          "oklch(72% 0.1 255)",
+          "oklch(84% 0.05 255)",
+          "oklch(92% 0.03 255)",
+          "oklch(96.8% 0.015 255)"
+        ]
+      },
+      "realization-emerald": {
+        "role": "secondary",
+        "displayName": "Zamrud Realisasi",
+        "canonical": "oklch(59.6% 0.145 163.2)",
+        "tonalRamp": [
+          "oklch(24% 0.07 163.2)",
+          "oklch(35% 0.1 163.2)",
+          "oklch(47% 0.13 163.2)",
+          "oklch(59.6% 0.145 163.2)",
+          "oklch(71% 0.13 163.2)",
+          "oklch(82% 0.09 163.2)",
+          "oklch(91% 0.05 163.2)",
+          "oklch(97% 0.02 163.2)"
+        ]
+      },
+      "realization-emerald-soft": {
+        "role": "secondary",
+        "displayName": "Zamrud Grafik",
+        "canonical": "oklch(69.6% 0.149 162.5)",
+        "tonalRamp": [
+          "oklch(24% 0.07 162.5)",
+          "oklch(35% 0.1 162.5)",
+          "oklch(47% 0.13 162.5)",
+          "oklch(59% 0.145 162.5)",
+          "oklch(69.6% 0.149 162.5)",
+          "oklch(81% 0.09 162.5)",
+          "oklch(90% 0.05 162.5)",
+          "oklch(96% 0.02 162.5)"
+        ]
+      },
+      "realization-emerald-tint": {
+        "role": "secondary",
+        "displayName": "Zamrud Halus",
+        "canonical": "oklch(97.9% 0.021 166.1)",
+        "tonalRamp": [
+          "oklch(24% 0.07 166.1)",
+          "oklch(36% 0.1 166.1)",
+          "oklch(48% 0.12 166.1)",
+          "oklch(60% 0.13 166.1)",
+          "oklch(72% 0.1 166.1)",
+          "oklch(83% 0.07 166.1)",
+          "oklch(92% 0.04 166.1)",
+          "oklch(97.9% 0.021 166.1)"
+        ]
+      },
+      "arrears-rose": {
+        "role": "tertiary",
+        "displayName": "Mawar Piutang",
+        "canonical": "oklch(58.6% 0.222 17.6)",
+        "tonalRamp": [
+          "oklch(24% 0.11 17.6)",
+          "oklch(35% 0.15 17.6)",
+          "oklch(47% 0.19 17.6)",
+          "oklch(58.6% 0.222 17.6)",
+          "oklch(70% 0.17 17.6)",
+          "oklch(81% 0.11 17.6)",
+          "oklch(90% 0.05 17.6)",
+          "oklch(96.9% 0.015 17.6)"
+        ]
+      },
+      "arrears-rose-tint": {
+        "role": "tertiary",
+        "displayName": "Mawar Halus",
+        "canonical": "oklch(96.9% 0.015 12.4)",
+        "tonalRamp": [
+          "oklch(25% 0.1 12.4)",
+          "oklch(36% 0.14 12.4)",
+          "oklch(48% 0.18 12.4)",
+          "oklch(60% 0.19 12.4)",
+          "oklch(72% 0.14 12.4)",
+          "oklch(83% 0.09 12.4)",
+          "oklch(91% 0.04 12.4)",
+          "oklch(96.9% 0.015 12.4)"
+        ]
+      },
+      "warning-amber": {
+        "role": "tertiary",
+        "displayName": "Kuning Peringatan",
+        "canonical": "oklch(66.6% 0.157 58.3)",
+        "tonalRamp": [
+          "oklch(26% 0.08 58.3)",
+          "oklch(38% 0.11 58.3)",
+          "oklch(52% 0.14 58.3)",
+          "oklch(66.6% 0.157 58.3)",
+          "oklch(76% 0.14 58.3)",
+          "oklch(85% 0.1 58.3)",
+          "oklch(92% 0.05 58.3)",
+          "oklch(98% 0.02 58.3)"
+        ]
+      },
+      "warning-amber-tint": {
+        "role": "tertiary",
+        "displayName": "Kuning Halus",
+        "canonical": "oklch(98.7% 0.022 95.3)",
+        "tonalRamp": [
+          "oklch(28% 0.08 95.3)",
+          "oklch(40% 0.11 95.3)",
+          "oklch(53% 0.14 95.3)",
+          "oklch(67% 0.15 95.3)",
+          "oklch(78% 0.12 95.3)",
+          "oklch(87% 0.08 95.3)",
+          "oklch(94% 0.04 95.3)",
+          "oklch(98.7% 0.022 95.3)"
+        ]
+      },
+      "canvas-slate": {
+        "role": "neutral",
+        "displayName": "Kanvas Kertas Dingin",
+        "canonical": "oklch(98.4% 0.003 247.9)",
+        "tonalRamp": [
+          "oklch(20.8% 0.042 265.8)",
+          "oklch(27.9% 0.041 260)",
+          "oklch(37.2% 0.044 257.3)",
+          "oklch(44.6% 0.043 257.3)",
+          "oklch(55.4% 0.046 257.4)",
+          "oklch(70.4% 0.04 256.8)",
+          "oklch(86.9% 0.022 252.9)",
+          "oklch(98.4% 0.003 247.9)"
+        ]
+      },
+      "surface-white": {
+        "role": "neutral",
+        "displayName": "Permukaan Putih",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(18% 0 0)",
+          "oklch(30% 0 0)",
+          "oklch(45% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(88% 0 0)",
+          "oklch(95% 0 0)",
+          "oklch(100% 0 0)"
+        ]
+      },
+      "surface-muted": {
+        "role": "neutral",
+        "displayName": "Permukaan Sekunder",
+        "canonical": "oklch(96.8% 0.007 247.9)",
+        "tonalRamp": [
+          "oklch(20.8% 0.042 265.8)",
+          "oklch(27.9% 0.041 260)",
+          "oklch(37.2% 0.044 257.3)",
+          "oklch(44.6% 0.043 257.3)",
+          "oklch(55.4% 0.046 257.4)",
+          "oklch(70.4% 0.04 256.8)",
+          "oklch(86.9% 0.022 252.9)",
+          "oklch(96.8% 0.007 247.9)"
+        ]
+      },
+      "border-slate": {
+        "role": "neutral",
+        "displayName": "Garis Bingkai Tipis",
+        "canonical": "oklch(92.9% 0.013 255.5)",
+        "tonalRamp": [
+          "oklch(20.8% 0.042 265.8)",
+          "oklch(27.9% 0.041 260)",
+          "oklch(37.2% 0.044 257.3)",
+          "oklch(44.6% 0.043 257.3)",
+          "oklch(55.4% 0.046 257.4)",
+          "oklch(70.4% 0.04 256.8)",
+          "oklch(92.9% 0.013 255.5)",
+          "oklch(98.4% 0.003 247.9)"
+        ]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Tinta Utama",
+        "canonical": "oklch(27.9% 0.041 260)",
+        "tonalRamp": [
+          "oklch(20.8% 0.042 265.8)",
+          "oklch(27.9% 0.041 260)",
+          "oklch(37.2% 0.044 257.3)",
+          "oklch(44.6% 0.043 257.3)",
+          "oklch(55.4% 0.046 257.4)",
+          "oklch(70.4% 0.04 256.8)",
+          "oklch(86.9% 0.022 252.9)",
+          "oklch(96.8% 0.007 247.9)"
+        ]
+      },
+      "ink-strong": {
+        "role": "neutral",
+        "displayName": "Tinta Tajam",
+        "canonical": "oklch(20.8% 0.042 265.8)",
+        "tonalRamp": [
+          "oklch(20.8% 0.042 265.8)",
+          "oklch(27.9% 0.041 260)",
+          "oklch(37.2% 0.044 257.3)",
+          "oklch(44.6% 0.043 257.3)",
+          "oklch(55.4% 0.046 257.4)",
+          "oklch(70.4% 0.04 256.8)",
+          "oklch(86.9% 0.022 252.9)",
+          "oklch(96.8% 0.007 247.9)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Tinta Sekunder",
+        "canonical": "oklch(44.6% 0.043 257.3)",
+        "tonalRamp": [
+          "oklch(20.8% 0.042 265.8)",
+          "oklch(27.9% 0.041 260)",
+          "oklch(37.2% 0.044 257.3)",
+          "oklch(44.6% 0.043 257.3)",
+          "oklch(55.4% 0.046 257.4)",
+          "oklch(70.4% 0.04 256.8)",
+          "oklch(86.9% 0.022 252.9)",
+          "oklch(96.8% 0.007 247.9)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Tinta Redup",
+        "canonical": "oklch(55.4% 0.046 257.4)",
+        "tonalRamp": [
+          "oklch(20.8% 0.042 265.8)",
+          "oklch(27.9% 0.041 260)",
+          "oklch(37.2% 0.044 257.3)",
+          "oklch(44.6% 0.043 257.3)",
+          "oklch(55.4% 0.046 257.4)",
+          "oklch(70.4% 0.04 256.8)",
+          "oklch(86.9% 0.022 252.9)",
+          "oklch(96.8% 0.007 247.9)"
+        ]
+      },
+      "qr-teal": {
+        "role": "tertiary",
+        "displayName": "Teal Verifikasi QR",
+        "canonical": "oklch(51.1% 0.096 186.4)",
+        "tonalRamp": [
+          "oklch(24% 0.05 186.4)",
+          "oklch(34% 0.07 186.4)",
+          "oklch(43% 0.085 186.4)",
+          "oklch(51.1% 0.096 186.4)",
+          "oklch(63% 0.09 186.4)",
+          "oklch(76% 0.065 186.4)",
+          "oklch(88% 0.035 186.4)",
+          "oklch(96% 0.015 186.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Judul utama halaman verifikasi dokumen QR publik." },
+      "headline": { "displayName": "Headline", "purpose": "Angka nominal KPI utama pada Dashboard." },
+      "title": { "displayName": "Title", "purpose": "Judul aplikasi di header, modal, dan kartu utama." },
+      "body": { "displayName": "Body", "purpose": "Teks deskriptif, isi modal, dan sel tabel." },
+      "label": { "displayName": "Label", "purpose": "Label form, judul KPI uppercase, header tabel, dan tombol." }
+    },
+    "shadows": [
+      { "name": "resting-card", "value": "0 1px 2px 0 rgb(0 0 0 / 0.05)", "purpose": "Bayangan ambient tipis pada kartu KPI, panel tabel, dan kontrol putih." },
+      { "name": "floating-bar", "value": "0 10px 28px rgba(15, 23, 42, 0.16)", "purpose": "Bilah navigasi bawah mobile dan popover menu More." },
+      { "name": "modal-overlay", "value": "0 25px 50px -12px rgb(0 0 0 / 0.25)", "purpose": "Dialog modal, toast, dan bilah ringkasan aksi batch melayang." },
+      { "name": "focus-halo", "value": "0 0 0 4px rgba(37, 99, 235, 0.18)", "purpose": "Halo fokus keyboard di sekeliling outline 3px solid #2563eb." }
+    ],
+    "motion": [
+      { "name": "ease-enter", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Kurva masuk tab, modal, menu More, dan floating summary bar." },
+      { "name": "duration-control", "value": "180ms", "purpose": "Transisi warna dan bayangan tombol navigasi dan kontrol interaktif." },
+      { "name": "duration-reduced", "value": "120ms", "purpose": "Durasi fade dan transisi non-spasial saat prefers-reduced-motion: reduce aktif." }
+    ],
+    "breakpoints": [
+      { "name": "xs", "value": "500px" },
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Tombol aksi utama untuk simpan, cetak laporan, dan navigasi aktif.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9V2h12v7\"/><path d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\"/><rect x=\"6\" y=\"14\" width=\"12\" height=\"8\"/></svg><span>Cetak Laporan Desa</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background-color: #2563eb; color: #ffffff; border: 0; border-radius: 12px; padding: 10px 14px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; font-weight: 600; line-height: 1.2; cursor: pointer; box-shadow: 0 1px 2px 0 rgba(37, 99, 235, 0.2); transition: background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease; } .ds-btn-primary:hover { background-color: #1d4ed8; } .ds-btn-primary:active { transform: scale(0.98); } .ds-btn-primary:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.18); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Tombol netral berbingkai slate untuk batal, tutup modal, atau reset ringan.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"3 6 5 6 21 6\"/><path d=\"M19 6l-1 14H6L5 6\"/><path d=\"M10 11v6\"/><path d=\"M14 11v6\"/></svg><span>Kosongkan Database</span></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 6px; background-color: #ffffff; color: #475569; border: 1px solid rgba(226, 232, 240, 0.8); border-radius: 12px; padding: 6px 12px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; font-weight: 500; line-height: 1.2; cursor: pointer; box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease; } .ds-btn-secondary:hover { background-color: #fff1f2; color: #e11d48; border-color: #fecdd3; } .ds-btn-secondary:active { transform: scale(0.98); } .ds-btn-secondary:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.18); }"
+    },
+    {
+      "name": "Search & Form Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Kolom pencarian dan filter data NOP dengan bingkai slate dan fokus biru.",
+      "html": "<input type=\"search\" class=\"ds-input\" placeholder=\"Ketik NOP, nama, alamat, atau kolektor...\" />",
+      "css": ".ds-input { width: 100%; background-color: #ffffff; color: #1e293b; border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px 14px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; line-height: 1.4; outline: none; transition: border-color 180ms ease, box-shadow 180ms ease; } .ds-input::placeholder { color: #94a3b8; } .ds-input:hover { border-color: #cbd5e1; } .ds-input:focus { border-color: #3b82f6; box-shadow: 0 0 0 2px #dbeafe; } .ds-input:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.18); }"
+    },
+    {
+      "name": "KPI Summary Card",
+      "kind": "card",
+      "refersTo": "card-surface",
+      "description": "Kartu ringkasan metrik PBB-P2 berbingkai tipis dengan ikon kategori di kanan atas.",
+      "html": "<div class=\"ds-kpi-card\"><div class=\"ds-kpi-top\"><span class=\"ds-kpi-label\">REALISASI SETORAN</span><span class=\"ds-kpi-icon\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 11.08V12a10 10 0 1 1-5.93-9.14\"/><polyline points=\"22 4 12 14.01 9 11.01\"/></svg></span></div><div class=\"ds-kpi-value\">Rp 48.250.000</div><div class=\"ds-kpi-sub\">312 NOP Lunas</div></div>",
+      "css": ".ds-kpi-card { background-color: #ffffff; border: 1px solid rgba(226, 232, 240, 0.8); border-radius: 16px; padding: 16px; box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; display: flex; flex-direction: column; gap: 12px; transition: border-color 180ms ease; } .ds-kpi-card:hover { border-color: #cbd5e1; } .ds-kpi-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; } .ds-kpi-label { font-size: 11px; font-weight: 600; color: #059669; text-transform: uppercase; letter-spacing: 0.05em; } .ds-kpi-icon { width: 32px; height: 32px; border-radius: 12px; background-color: #ecfdf5; color: #059669; display: inline-flex; align-items: center; justify-content: center; } .ds-kpi-value { font-size: 20px; font-weight: 700; color: #047857; letter-spacing: -0.02em; line-height: 1.2; } .ds-kpi-sub { font-size: 11px; font-weight: 500; color: #059669; }"
+    },
+    {
+      "name": "Status Chip",
+      "kind": "chip",
+      "refersTo": "chip-status",
+      "description": "Badge status pelunasan wajib pajak pada baris tabel dan pratinjau cepat.",
+      "html": "<div class=\"ds-chip-group\"><span class=\"ds-chip ds-chip-lunas\">LUNAS</span><span class=\"ds-chip ds-chip-belum\">BELUM</span></div>",
+      "css": ".ds-chip-group { display: inline-flex; gap: 8px; align-items: center; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; } .ds-chip { display: inline-flex; align-items: center; padding: 4px 8px; border-radius: 8px; font-size: 11px; font-weight: 600; line-height: 1.2; } .ds-chip-lunas { background-color: #ecfdf5; color: #047857; } .ds-chip-belum { background-color: #fff1f2; color: #be123c; }"
+    },
+    {
+      "name": "Sidebar Navigation Stack",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "Menu vertikal desktop dengan item aktif Biru Layanan dan item pasif slate.",
+      "html": "<nav class=\"ds-nav\"><button type=\"button\" class=\"ds-nav-item ds-nav-active\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M21.21 15.89A10 10 0 1 1 8 2.83\"/><path d=\"M22 12A10 10 0 0 0 12 2v10z\"/></svg><span>Dashboard Utama</span></button><button type=\"button\" class=\"ds-nav-item\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5\"/><path d=\"M3 12c0 1.66 4 3 9 3s9-1.34 9-3\"/></svg><span>Data Master NOP</span></button></nav>",
+      "css": ".ds-nav { display: flex; flex-direction: column; gap: 4px; background-color: #ffffff; border: 1px solid rgba(226, 232, 240, 0.8); border-radius: 16px; padding: 10px; box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; } .ds-nav-item { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; border: 0; border-radius: 12px; padding: 10px 14px; font-size: 12px; font-weight: 500; color: #475569; background: transparent; cursor: pointer; transition: background-color 180ms ease, color 180ms ease, transform 180ms ease; } .ds-nav-item:hover { background-color: rgba(241, 245, 249, 0.7); color: #0f172a; } .ds-nav-item:active { transform: scale(0.98); } .ds-nav-item:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.18); } .ds-nav-active { background-color: #2563eb; color: #ffffff; font-weight: 600; box-shadow: 0 1px 2px 0 rgba(59, 130, 246, 0.2); } .ds-nav-active:hover { background-color: #1d4ed8; color: #ffffff; }"
+    },
+    {
+      "name": "Feedback Toast",
+      "kind": "custom",
+      "refersTo": "chip-status",
+      "description": "Notifikasi mengambang kontras tinggi untuk konfirmasi simpan atau peringatan galat.",
+      "html": "<div class=\"ds-toast\" role=\"status\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 11.08V12a10 10 0 1 1-5.93-9.14\"/><polyline points=\"22 4 12 14.01 9 11.01\"/></svg><span>Data pembayaran NOP berhasil disimpan.</span></div>",
+      "css": ".ds-toast { display: inline-flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 16px; background-color: #064e3b; color: #d1fae5; border: 1px solid #047857; box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; font-weight: 600; transition: opacity 180ms ease; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Buku Besar Digital Desa",
+    "overview": "Antarmuka SIP-PBB Desa dirancang sebagai **Buku Besar Digital Desa** — ruang kerja operasional harian yang jernih, padat, dan bebas distraksi agar perangkat desa dapat membaca angka ketetapan pajak, melacak status pelunasan per kolektor/wilayah, dan menerbitkan tagihan resmi dengan cepat. Alih-alih tampilan dekoratif, kepadatan informasi ditata melalui kartu putih berbingkai tipis di atas kanvas abu-abu kebiruan terang, sehingga data tabular dan ringkasan KPI langsung menjadi pusat perhatian.\n\nAplikasi ini dijalankan baik di komputer kantor desa (desktop) maupun langsung di lapangan oleh kolektor atau kepala dusun (ponsel), serta mendukung dua konteks visual khusus yang terpisah dari kanvas kerja utama: tampilan verifikasi QR publik dan lembaran cetak PDF/SPPT resmi. Gerak dan transisi dijaga tetap fungsional dan cepat, serta mematuhi preferensi `prefers-reduced-motion` dengan menonaktifkan animasi berulang dan gerak spasial sembari mempertahankan umpan balik perubahan state (`120ms`).",
+    "keyCharacteristics": [
+      "Kanvas kerja terang dan tenang dengan kartu putih berbingkai tipis serta bayangan ambient ringan.",
+      "Hirarki tipografi padat untuk data numerik Rupiah, NOP, dan tabel multi-kolom.",
+      "Warna aksen biru layanan tunggal sebagai penuntun aksi utama, dipasangkan dengan warna semantik status yang konsisten.",
+      "Adaptasi responsif tegas: sidebar lengket di desktop, bilah navigasi kaca melayang di ponsel, dan modal berubah menjadi *bottom-sheet* di layar sempit.",
+      "Pengecualian konteks khusus yang terdokumentasi untuk halaman verifikasi QR publik dan tata letak cetak resmi."
+    ],
+    "rules": [
+      {
+        "name": "The One Primary Accent Rule",
+        "body": "Biru Layanan hanya dipakai untuk aksi utama, status navigasi aktif, dan fokus keyboard; status data wajib memakai semantik Zamrud, Mawar, atau Kuning agar tidak bertabrakan makna.",
+        "section": "colors"
+      },
+      {
+        "name": "The Special Context Isolation Rule",
+        "body": "Warna Teal Verifikasi QR dan kanvas cetak putih polos hanya berlaku di halaman verifikasi QR publik dan area `#print-area`, tidak pernah bocor ke UI kerja utama.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Scan Rule",
+        "body": "Seluruh kode NOP ditampilkan dengan gaya monospace dan angka nominal Rupiah diberi bobot `600`–`700` dengan `tracking-tight` agar kolom angka sejajar secara visual saat dipindai.",
+        "section": "typography"
+      },
+      {
+        "name": "The Border-First Ledger Rule",
+        "body": "Permukaan diam selalu dibatasi garis slate tipis (`1px`) sebelum diberi bayangan; bayangan besar hanya boleh dipakai untuk lapisan yang benar-benar melayang di atas konten.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do pertahankan latar `#f8fafc` dan kartu `#ffffff` berbingkai `1px solid #e2e8f0` agar hierarki angka buku besar tetap jernih.",
+      "Do gunakan warna semantik secara disiplin: Biru Layanan untuk aksi/navigasi, Zamrud untuk realisasi/lunas, Mawar untuk tunggakan/hapus, dan Kuning untuk status perhatian.",
+      "Do pastikan setiap kontrol interaktif mempertahankan indikator `:focus-visible` `3px solid #2563eb` dan transisi non-spasial singkat (`120ms`) saat `prefers-reduced-motion: reduce`.",
+      "Do jaga agar modal responsif menjadi *bottom-sheet* di bawah `640px` dan tabel terbungkus `overflow-x-auto`."
+    ],
+    "donts": [
+      "Don't campurkan tema Teal Verifikasi QR (`#075e54`–`#15947f`) atau gaya cetak polos ke dalam tab operasional utama aplikasi.",
+      "Don't gunakan bayangan berat (`shadow-xl`/`shadow-2xl`) pada kartu statis di halaman; simpan hanya untuk modal, toast, popover, dan bilah aksi melayang.",
+      "Don't hilangkan umpan balik perubahan state atau ubah animasi `tabFadeIn`/`tabFadeOut` tanpa menjaga event transisi komponen melayang saat `prefers-reduced-motion: reduce`."
+    ]
+  }
+}

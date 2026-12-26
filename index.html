@@ -122,6 +122,10 @@
             from { opacity: 0; }
             to { opacity: 1; }
         }
+        @keyframes tabFadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
         @keyframes tabSlideIn {
             from { opacity: 0; transform: translateY(7px); }
             to { opacity: 1; transform: translateY(0); }
@@ -196,10 +200,58 @@
             .modal-closing { align-items: flex-end !important; }
         }
         @media (prefers-reduced-motion: reduce) {
-            .mobile-nav-btn, .mobile-more-item { transition: none !important; }
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                transition-duration: 0.01ms !important;
+            /* Matikan animasi dekoratif berulang */
+            .animate-pulse,
+            .animate-ping,
+            .mobile-nav-btn.is-active i {
+                animation: none !important;
+            }
+            /* Hilangkan gerak spasial (translate/scale), pertahankan fade singkat agar perubahan state tetap terbaca */
+            .tab-content.tab-entering {
+                animation: tabFadeIn 120ms ease-out !important;
+            }
+            .floating-summary-enter {
+                animation: tabFadeIn 120ms ease-out both !important;
+            }
+            .floating-summary-exit {
+                animation: tabFadeOut 100ms ease-in both !important;
+            }
+            .fixed.inset-0:not(.hidden),
+            .fixed.inset-0:not(.hidden) > div {
+                animation: tabFadeIn 120ms ease-out both !important;
+            }
+            .fixed.inset-0.modal-closing,
+            .fixed.inset-0.modal-closing > div {
+                animation: tabFadeOut 100ms ease-in both !important;
+            }
+            .mobile-more-menu:not([hidden]) {
+                animation: tabFadeIn 120ms ease-out !important;
+            }
+            .nav-btn:active,
+            .mobile-nav-btn:active,
+            .mobile-more-item:active {
+                transform: none !important;
+            }
+            /* Pertahankan transisi non-spasial (warna, fokus, bayangan, opasitas) dengan durasi singkat */
+            .nav-btn,
+            .mobile-nav-btn,
+            .mobile-more-item,
+            :where(button, [role="button"], a, input, select, textarea) {
+                transition-property: color, background-color, border-color, box-shadow, outline-color, outline-offset, opacity !important;
+                transition-duration: 120ms !important;
+                transition-timing-function: ease-out !important;
+            }
+            [class*="transition"]:not(.transition-none),
+            tr.transition-colors {
+                transition-property: color, background-color, border-color, box-shadow, opacity !important;
+                transition-duration: 120ms !important;
+                transition-timing-function: ease-out !important;
+            }
+            #toast-container > div {
+                --tw-translate-y: 0px !important;
+                transform: none !important;
+                transition-property: opacity !important;
+                transition-duration: 120ms !important;
             }
         }
         @media print {
@@ -2783,10 +2835,25 @@
 
         
 
+        const reducedMotionQuery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+        function syncChartMotionPreference() {
+            if (typeof Chart === 'undefined') return;
+            const reduce = Boolean(reducedMotionQuery && reducedMotionQuery.matches);
+            Chart.defaults.animation = reduce ? false : { duration: 400 };
+            [chartKolektorInstance, chartPieInstance, chartRiwayatPembayaranInstance, chartWilayahInstance].forEach(chart => {
+                if (!chart) return;
+                chart.options.animation = reduce ? false : { duration: 400 };
+            });
+        }
+        if (reducedMotionQuery && typeof reducedMotionQuery.addEventListener === 'function') {
+            reducedMotionQuery.addEventListener('change', syncChartMotionPreference);
+        }
+
         function initCharts() {
             Chart.defaults.font.family = "'Inter', sans-serif";
             Chart.defaults.font.size = 11;
             Chart.defaults.color = '#64748b';
+            syncChartMotionPreference();
 
             const ctxBar = document.getElementById('chartKolektor').getContext('2d');
             chartKolektorInstance = new Chart(ctxBar, {
