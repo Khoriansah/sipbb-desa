@@ -84,9 +84,6 @@
         ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 
         /* Transisi lembut antar halaman/tab */
-        .tab-content.tab-entering {
-            animation: tabSlideIn 320ms cubic-bezier(0.22, 1, 0.36, 1);
-        }
         .nav-btn {
             transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
         }
@@ -97,13 +94,6 @@
             box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.18);
         }
         .nav-btn:focus-visible { outline-offset: 3px; }
-        .floating-summary-enter {
-            animation: floatingSummaryIn 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
-        }
-        .floating-summary-exit {
-            animation: floatingSummaryOut 220ms cubic-bezier(0.4, 0, 1, 1) both;
-            pointer-events: none;
-        }
         /* Animasi modal: overlay memudar, panel muncul lembut dari bawah */
         .fixed.inset-0:not(.hidden) {
             animation: modalOverlayIn 180ms ease-out both;
@@ -135,25 +125,11 @@
             from { opacity: 1; transform: translateY(0) scale(1); }
             to { opacity: 0; transform: translateY(8px) scale(0.985); }
         }
-        @keyframes tabFadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-        @keyframes tabFadeOut {
             from { opacity: 1; }
             to { opacity: 0; }
         }
-        @keyframes tabSlideIn {
-            from { opacity: 0; transform: translateY(7px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes floatingSummaryIn {
             from { opacity: 0; transform: translate(-50%, 18px) scale(0.96); }
             to { opacity: 1; transform: translate(-50%, 0) scale(1); }
-        }
-        @keyframes floatingSummaryOut {
-            from { opacity: 1; transform: translate(-50%, 0) scale(1); }
-            to { opacity: 0; transform: translate(-50%, 14px) scale(0.96); }
         }
         /* Responsif tabel dan modal pada layar kecil */
         .overflow-x-auto > table { width: 100%; }
@@ -163,10 +139,10 @@
         .mobile-nav-btn.is-active { color: var(--color-civic-blue); background: var(--color-civic-blue-tint); }
         .mobile-nav-btn { transition: color 180ms ease, background-color 180ms ease, transform 180ms ease; }
         .mobile-nav-btn:active { transform: translateY(1px) scale(.96); }
-        .mobile-nav-btn.is-active i { animation: mobileNavIconIn 220ms cubic-bezier(.22,1,.36,1); }
-        .mobile-more-menu { position: absolute; animation: mobileMoreIn 180ms cubic-bezier(.22,1,.36,1); }
-        @keyframes mobileNavIconIn { from { opacity: .35; transform: translateY(3px) scale(.82); } to { opacity: 1; transform: translateY(0) scale(1); } }
-        @keyframes mobileMoreIn { from { opacity: 0; transform: translateY(8px) scale(.96); transform-origin: bottom right; } to { opacity: 1; transform: translateY(0) scale(1); } }
+        
+        .mobile-more-menu { position: absolute; }
+        
+        
         .mobile-more-menu[hidden] { animation: none; }
         .mobile-more-menu { position: absolute; right: .35rem; bottom: 4.8rem; display: grid; grid-template-columns: repeat(2, minmax(7rem, 1fr)); gap: .35rem; width: min(17rem, calc(100vw - 1.5rem)); padding: .5rem; background: rgba(255,255,255,.98); border: 1px solid var(--color-border-slate); border-radius: 1rem; box-shadow: 0 10px 28px rgba(15,23,42,.16); }
         .mobile-more-menu[hidden] { display: none; }
@@ -222,27 +198,6 @@
             .animate-ping,
             .mobile-nav-btn.is-active i {
                 animation: none !important;
-            }
-            /* Hilangkan gerak spasial (translate/scale), pertahankan fade singkat agar perubahan state tetap terbaca */
-            .tab-content.tab-entering {
-                animation: tabFadeIn 120ms ease-out !important;
-            }
-            .floating-summary-enter {
-                animation: tabFadeIn 120ms ease-out both !important;
-            }
-            .floating-summary-exit {
-                animation: tabFadeOut 100ms ease-in both !important;
-            }
-            .fixed.inset-0:not(.hidden),
-            .fixed.inset-0:not(.hidden) > div {
-                animation: tabFadeIn 120ms ease-out both !important;
-            }
-            .fixed.inset-0.modal-closing,
-            .fixed.inset-0.modal-closing > div {
-                animation: tabFadeOut 100ms ease-in both !important;
-            }
-            .mobile-more-menu:not([hidden]) {
-                animation: tabFadeIn 120ms ease-out !important;
             }
             .nav-btn:active,
             .mobile-nav-btn:active,
